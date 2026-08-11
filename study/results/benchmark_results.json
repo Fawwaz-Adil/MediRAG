@@ -1,0 +1,1372 @@
+[
+  {
+    "config": "small_no_overlap",
+    "recall_at_1": 0.1842,
+    "recall_at_3": 0.2632,
+    "recall_at_5": 0.2632,
+    "details": [
+      {
+        "id": "adult_001",
+        "type": "fact_lookup",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_002",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_003",
+        "type": "fact_lookup",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true
+      },
+      {
+        "id": "adult_004",
+        "type": "multi_section",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_006",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_007",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_008",
+        "type": "fact_lookup",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true
+      },
+      {
+        "id": "adult_009",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_010",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_011",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_012",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_013",
+        "type": "fact_lookup",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true
+      },
+      {
+        "id": "adult_014",
+        "type": "fact_lookup",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_015",
+        "type": "fact_lookup",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_016",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_017",
+        "type": "edge_case",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_018",
+        "type": "multi_section",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_019",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_020",
+        "type": "fact_lookup",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "child_001",
+        "type": "fact_lookup",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true
+      },
+      {
+        "id": "child_002",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "child_003",
+        "type": "edge_case",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "child_004",
+        "type": "fact_lookup",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true
+      },
+      {
+        "id": "child_005",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true
+      },
+      {
+        "id": "child_006",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "child_007",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "child_008",
+        "type": "fact_lookup",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true
+      },
+      {
+        "id": "child_009",
+        "type": "fact_lookup",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "child_010",
+        "type": "multi_section",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "child_011",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "child_012",
+        "type": "edge_case",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true
+      },
+      {
+        "id": "child_014",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "child_015",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "child_016",
+        "type": "multi_section",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true
+      },
+      {
+        "id": "child_017",
+        "type": "fact_lookup",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true
+      },
+      {
+        "id": "child_018",
+        "type": "fact_lookup",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "child_019",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "child_020",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      }
+    ]
+  },
+  {
+    "config": "medium_overlap",
+    "recall_at_1": 0.2368,
+    "recall_at_3": 0.2895,
+    "recall_at_5": 0.2895,
+    "details": [
+      {
+        "id": "adult_001",
+        "type": "fact_lookup",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_002",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_003",
+        "type": "fact_lookup",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true
+      },
+      {
+        "id": "adult_004",
+        "type": "multi_section",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_006",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_007",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_008",
+        "type": "fact_lookup",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true
+      },
+      {
+        "id": "adult_009",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_010",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_011",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_012",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_013",
+        "type": "fact_lookup",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true
+      },
+      {
+        "id": "adult_014",
+        "type": "fact_lookup",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_015",
+        "type": "fact_lookup",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_016",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_017",
+        "type": "edge_case",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_018",
+        "type": "multi_section",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_019",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_020",
+        "type": "fact_lookup",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "child_001",
+        "type": "fact_lookup",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true
+      },
+      {
+        "id": "child_002",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "child_003",
+        "type": "edge_case",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true
+      },
+      {
+        "id": "child_004",
+        "type": "fact_lookup",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true
+      },
+      {
+        "id": "child_005",
+        "type": "list_retrieval",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true
+      },
+      {
+        "id": "child_006",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "child_007",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "child_008",
+        "type": "fact_lookup",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true
+      },
+      {
+        "id": "child_009",
+        "type": "fact_lookup",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "child_010",
+        "type": "multi_section",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "child_011",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "child_012",
+        "type": "edge_case",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true
+      },
+      {
+        "id": "child_014",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "child_015",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "child_016",
+        "type": "multi_section",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true
+      },
+      {
+        "id": "child_017",
+        "type": "fact_lookup",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true
+      },
+      {
+        "id": "child_018",
+        "type": "fact_lookup",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "child_019",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "child_020",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      }
+    ]
+  },
+  {
+    "config": "baseline_current",
+    "recall_at_1": 0.1316,
+    "recall_at_3": 0.2105,
+    "recall_at_5": 0.2895,
+    "details": [
+      {
+        "id": "adult_001",
+        "type": "fact_lookup",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_002",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_003",
+        "type": "fact_lookup",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true
+      },
+      {
+        "id": "adult_004",
+        "type": "multi_section",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_006",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_007",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_008",
+        "type": "fact_lookup",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true
+      },
+      {
+        "id": "adult_009",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_010",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_011",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_012",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_013",
+        "type": "fact_lookup",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true
+      },
+      {
+        "id": "adult_014",
+        "type": "fact_lookup",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_015",
+        "type": "fact_lookup",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_016",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_017",
+        "type": "edge_case",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_018",
+        "type": "multi_section",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_019",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_020",
+        "type": "fact_lookup",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "child_001",
+        "type": "fact_lookup",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": true
+      },
+      {
+        "id": "child_002",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "child_003",
+        "type": "edge_case",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": true
+      },
+      {
+        "id": "child_004",
+        "type": "fact_lookup",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true
+      },
+      {
+        "id": "child_005",
+        "type": "list_retrieval",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true
+      },
+      {
+        "id": "child_006",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "child_007",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "child_008",
+        "type": "fact_lookup",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true
+      },
+      {
+        "id": "child_009",
+        "type": "fact_lookup",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "child_010",
+        "type": "multi_section",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "child_011",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "child_012",
+        "type": "edge_case",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true
+      },
+      {
+        "id": "child_014",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "child_015",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "child_016",
+        "type": "multi_section",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": true
+      },
+      {
+        "id": "child_017",
+        "type": "fact_lookup",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true
+      },
+      {
+        "id": "child_018",
+        "type": "fact_lookup",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "child_019",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "child_020",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      }
+    ]
+  },
+  {
+    "config": "medium_high_overlap",
+    "recall_at_1": 0.2105,
+    "recall_at_3": 0.2632,
+    "recall_at_5": 0.2895,
+    "details": [
+      {
+        "id": "adult_001",
+        "type": "fact_lookup",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_002",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_003",
+        "type": "fact_lookup",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true
+      },
+      {
+        "id": "adult_004",
+        "type": "multi_section",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_006",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_007",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_008",
+        "type": "fact_lookup",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true
+      },
+      {
+        "id": "adult_009",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_010",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_011",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_012",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_013",
+        "type": "fact_lookup",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true
+      },
+      {
+        "id": "adult_014",
+        "type": "fact_lookup",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_015",
+        "type": "fact_lookup",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_016",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_017",
+        "type": "edge_case",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_018",
+        "type": "multi_section",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_019",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_020",
+        "type": "fact_lookup",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "child_001",
+        "type": "fact_lookup",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true
+      },
+      {
+        "id": "child_002",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "child_003",
+        "type": "edge_case",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": true
+      },
+      {
+        "id": "child_004",
+        "type": "fact_lookup",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true
+      },
+      {
+        "id": "child_005",
+        "type": "list_retrieval",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true
+      },
+      {
+        "id": "child_006",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "child_007",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "child_008",
+        "type": "fact_lookup",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true
+      },
+      {
+        "id": "child_009",
+        "type": "fact_lookup",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "child_010",
+        "type": "multi_section",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "child_011",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "child_012",
+        "type": "edge_case",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true
+      },
+      {
+        "id": "child_014",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "child_015",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "child_016",
+        "type": "multi_section",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true
+      },
+      {
+        "id": "child_017",
+        "type": "fact_lookup",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true
+      },
+      {
+        "id": "child_018",
+        "type": "fact_lookup",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "child_019",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "child_020",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      }
+    ]
+  },
+  {
+    "config": "large_overlap",
+    "recall_at_1": 0.1579,
+    "recall_at_3": 0.2632,
+    "recall_at_5": 0.2895,
+    "details": [
+      {
+        "id": "adult_001",
+        "type": "fact_lookup",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_002",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_003",
+        "type": "fact_lookup",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": true
+      },
+      {
+        "id": "adult_004",
+        "type": "multi_section",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_006",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_007",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_008",
+        "type": "fact_lookup",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true
+      },
+      {
+        "id": "adult_009",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_010",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_011",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_012",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_013",
+        "type": "fact_lookup",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true
+      },
+      {
+        "id": "adult_014",
+        "type": "fact_lookup",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_015",
+        "type": "fact_lookup",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_016",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_017",
+        "type": "edge_case",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_018",
+        "type": "multi_section",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_019",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "adult_020",
+        "type": "fact_lookup",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "child_001",
+        "type": "fact_lookup",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true
+      },
+      {
+        "id": "child_002",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "child_003",
+        "type": "edge_case",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true
+      },
+      {
+        "id": "child_004",
+        "type": "fact_lookup",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true
+      },
+      {
+        "id": "child_005",
+        "type": "list_retrieval",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true
+      },
+      {
+        "id": "child_006",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "child_007",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "child_008",
+        "type": "fact_lookup",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true
+      },
+      {
+        "id": "child_009",
+        "type": "fact_lookup",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "child_010",
+        "type": "multi_section",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "child_011",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "child_012",
+        "type": "edge_case",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true
+      },
+      {
+        "id": "child_014",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "child_015",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "child_016",
+        "type": "multi_section",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true
+      },
+      {
+        "id": "child_017",
+        "type": "fact_lookup",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true
+      },
+      {
+        "id": "child_018",
+        "type": "fact_lookup",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "child_019",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      },
+      {
+        "id": "child_020",
+        "type": "list_retrieval",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false
+      }
+    ]
+  }
+]

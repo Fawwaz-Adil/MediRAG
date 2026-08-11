@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+
+# Secrets
+.env
+
+# Generated FAISS vector stores (regenerate by running the ingest / build scripts)
+vector_store/
+study/vector_stores/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / editor folders
+.vscode/
+.idea/
